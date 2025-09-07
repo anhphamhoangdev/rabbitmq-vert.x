@@ -1,0 +1,16 @@
+{
+  "rabbitmq": {
+    "host": "localhost",
+    "port": 5672,
+    "username": "guest",
+    "password": "guest",
+    "virtualHost": "/",
+    "connectionTimeout": 6000,
+    "heartbeat": 60,
+    "automaticRecovery": true
+  },
+  "app": {
+    "name": "RabbitMQ Patterns Demo",
+    "version": "1.0.0"
+  }
+}
